@@ -1,0 +1,64 @@
+<div class="login">
+  <!-- Encabezado de marca -->
+  <div class="brand" aria-label="Carrera Ducati">
+    <div class="brand_text">CARRERA | DUCATI</div>
+  </div>
+
+  <!-- Imagen principal -->
+  <div class="hero">
+    <img class="img1" src="assets/images/ducati-carrera-panigale.webp" alt="Promoción Carrera Ducati" />
+    <img class="img2" src="assets/images/anuncio.png" alt="Anuncio Carrera Ducati" />
+  </div>
+
+  <!-- Título -->
+  <h1 class="title">INICIO DE SESIÓN</h1>
+
+  <!-- Campos del formulario -->
+  <div class="form">
+    <!-- Correo -->
+    <div class="form-control">
+      <input
+        type="email"
+        placeholder="Correo electrónico"
+        aria-label="Correo electrónico" />
+    </div>
+
+    <!-- Contraseña -->
+    <div class="form-control">
+      <input
+        type="password"
+        class="has-trailing"
+        placeholder="Contraseña"
+        aria-label="Contraseña" />
+      <button type="button" class="toggle-visibility" aria-label="Mostrar contraseña">
+        <!-- Ícono de ojo -->
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M1.5 12s3.5-6.5 10.5-6.5S22.5 12 22.5 12 19 18.5 12 18.5 1.5 12 1.5 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Enlace de ayuda -->
+    <p class="helper">
+      <a href="#">Recupera tu contraseña</a>
+    </p>
+
+    <!-- Botón principal -->
+    <button class="btn-primary">INGRESAR</button>
+  </div>
+
+  <!-- Línea divisora -->
+  <hr class="divider" />
+
+  <!-- Enlace inferior -->
+  <p class="footer-cta">
+    ¿Aún no tienes una cuenta?
+    <a routerLink="/registro">Regístrate</a>
+  </p>
+
+  <!-- Imagen principal -->
+  <div class="hero-bottom">
+    <img class="img3" src="assets/images/logo.png" alt="Logo Carrera Ducati" />
+  </div>
+</div>
